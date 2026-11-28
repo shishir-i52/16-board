@@ -1,0 +1,76 @@
+/* 16 BOARD - styling (wooden table, simple panels) */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.game-root {
+    -fx-background-color: #3b2412;
+    -fx-background-image: url("../images/wood-texture.png");
+    -fx-background-repeat: repeat;
+}
+
+/* ---- player panels ---- */
+.player-panel {
+    -fx-background-color: rgba(35, 20, 9, 0.82);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(255, 220, 160, 0.25);
+    -fx-border-width: 3;
+    -fx-border-radius: 16;
+    -fx-opacity: 0.72;
+}
+
+.player-panel.active {
+    -fx-opacity: 1.0;
+    -fx-border-color: #ffd34d;
+    -fx-background-color: rgba(70, 42, 18, 0.95);
+    -fx-effect: dropshadow(gaussian, rgba(255, 211, 77, 0.85), 26, 0.35, 0, 0);
+}
+
+.player-name {
+    -fx-text-fill: #fff1d6;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.red-panel .player-name   { -fx-text-fill: #ff8a7a; }
+.black-panel .player-name { -fx-text-fill: #e6e6e6; }
+
+.player-caption {
+    -fx-text-fill: #d9c3a0;
+    -fx-font-size: 16px;
+}
+
+.player-count {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 64px;
+    -fx-font-weight: bold;
+}
+
+/* ---- buttons ---- */
+.game-button {
+    -fx-background-color: #5a3818;
+    -fx-text-fill: #fff1d6;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 36 10 36;
+    -fx-background-radius: 10;
+    -fx-border-color: #d9b26e;
+    -fx-border-radius: 10;
+    -fx-border-width: 2;
+    -fx-cursor: hand;
+}
+
+.game-button:hover   { -fx-background-color: #7a4d22; }
+.game-button:pressed { -fx-background-color: #3f2810; }
+
+/* ---- winner overlay ---- */
+.winner-overlay {
+    -fx-background-color: rgba(10, 5, 2, 0.78);
+}
+
+.winner-text {
+    -fx-text-fill: #ffd34d;
+    -fx-font-size: 64px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.9), 12, 0.4, 0, 2);
+}
